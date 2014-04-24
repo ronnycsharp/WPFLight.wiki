@@ -3,10 +3,9 @@ Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Resou
 XamlReader.Load (stream);
 
 ***
-<ResourceDictionary 
+ <ResourceDictionary 
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
-
     <Style x:Key="{x:Type Button}" TargetType="{x:Type Button}">
     	<Style.Setters>
     		<Setter Property="Alpha" Value="0.9"/>

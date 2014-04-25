@@ -9,9 +9,10 @@ WPFLight is a port of the Windows Presentation Foundation based on Microsoft XNA
 * Controls                - Button, RadioButton, Label, ComboBox etc.
 * DependencyProperty      - register your dependency-properties like WPF
 * Brushes                 - LinearGradientBrush, RadialGradientBrush, SolidColorBrush...
+* Panels                  - Grid, StackPanel, WrapPanel, Canvas...
 
 But there is still a lot of work.
-I want to implement Bindings, ControlTemplates and many more and I need your help.
+I want to implement Bindings, ControlTemplates, RoutedEvents and many more and I need your help.
 
 Please, if you have a bug or a feature request, create a new issue. Before creating any issue, please search for existing issues.
 

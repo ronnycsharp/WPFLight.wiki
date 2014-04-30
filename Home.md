@@ -2,7 +2,7 @@ WPFLight is a port of the Windows Presentation Foundation based on Microsoft XNA
 
 ![](https://raw.githubusercontent.com/ronnycsharp/WPFLight/master/WPFLightGUI.png)
 
-# Features:
+# Features: 
 
 * XAML-Parser             - define your styles, brushes, resources etc. in XAML
 * Styles                  - define styles with triggers in XAML
@@ -11,11 +11,10 @@ WPFLight is a port of the Windows Presentation Foundation based on Microsoft XNA
 * DependencyProperty      - register your dependency-properties like WPF
 * Brushes                 - LinearGradientBrush, RadialGradientBrush, SolidColorBrush...
 * Panels                  - Grid, StackPanel, WrapPanel, Canvas...
+* Bindings                - OneWay, TwoWay, DataContext...
 
 But there is still a lot of work.
-I want to implement Bindings, ControlTemplates, RoutedEvents and many more and I need your help.
-
-Please, if you have a bug or a feature request, create a new issue. Before creating any issue, please search for existing issues.
+I want to implement ControlTemplates, RoutedEvents and many more and I need your help.
 
 # License
 

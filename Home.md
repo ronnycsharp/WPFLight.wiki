@@ -7,7 +7,7 @@ WPFLight is a port of the Windows Presentation Foundation based on Microsoft XNA
 * XAML-Parser             - define your styles, brushes, resources etc. in XAML
 * Styles                  - define styles with triggers in XAML
 * Animations              - Storyboards, Easing, SingleAnimation, SingleKeyFrameAnimation etc.
-* Controls                - Button, RadioButton, Label, ComboBox etc.
+* Controls                - Button, RadioButton, ToggleButton, ComboBox, ListBox, ScrollViewer, TrackBar, DataGrid, TabControl, TextBox, etc.
 * DependencyProperty      - register your dependency-properties like WPF
 * Brushes                 - LinearGradientBrush, RadialGradientBrush, SolidColorBrush...
 * Panels                  - Grid, StackPanel, WrapPanel, Canvas...

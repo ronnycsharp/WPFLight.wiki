@@ -13,8 +13,7 @@ WPFLight is a port of the Windows Presentation Foundation based on Microsoft XNA
 * Panels                  - Grid, StackPanel, WrapPanel, Canvas...
 * Bindings                - OneWay, TwoWay, DataContext...
 * CodeBehind              - Define your Elements in Xaml and access them in code
-* EventMapping            - <Button Click="Btn_Click" /> 
-                            The Click-Event will automatically be handled in the CodeBehind-File
+* EventMapping            - Events are automatically mapped to the codebehind-file
 
 # Roadmap-Features:
 * RoutedEvents

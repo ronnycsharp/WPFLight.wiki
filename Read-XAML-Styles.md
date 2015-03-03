@@ -1,6 +1,9 @@
-`Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Style.xaml");
+`
+Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Style.xaml");
+
 // read resource-dictionary
-XamlReader.Load (stream);`
+XamlReader.Load (stream);
+`
 ***
 <ResourceDictionary 
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"

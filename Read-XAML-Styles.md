@@ -1,5 +1,4 @@
-`
-Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Resources.Styles.xaml");
+`Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream("Resources.Styles.xaml");
 // read resource-dictionary
 XamlReader.Load (stream);
 `
